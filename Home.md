@@ -31,9 +31,11 @@
       * This command will make it so you have to rebuild the image everytime you make code changes
 
 ## Have code changes reflect in the container by using Volumes
-   * `docker run -it -p 3000:3000 -v /apps/node_modules -v $(pwd):/apps CONTAINER_ID`
+   * `docker run -it -p 3000:3000 -v /apps/node_modules -v ${PWD}:/app -e CHOKIDAR_USEPOLLING=true <IMAGE ID>`
       * `-v /apps/node_modules` says use the node_modules in the container not outside the container
-      * `$(pwd):/apps` says map the present working directory into the container's /apps folder so file changes will pick up
+      * `$(pwd):/apps` says map the present working directory into the container's /apps folder so file changes 
+will pick up
+      * `-e CHOKIDAR_USEPOLLING=true` is needed for react to pick up the file changes and update the browser
 
 ## Make a change to a file and see it reflected in the browser
    * Goto `localhost:3000`
