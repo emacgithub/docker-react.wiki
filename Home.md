@@ -16,4 +16,4 @@
 
 # Create two docker containers.  One for development and one for production
 
-[[images/docker-react-2.png]]
+[[images/docker-react-3.png]]
