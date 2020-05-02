@@ -13,3 +13,5 @@
 # Start development environment
   * `npm start`
   * This will launch the default react app locally on `localhost:3000`
+
+# Create two docker containers.  One for development and one for production
