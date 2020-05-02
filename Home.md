@@ -10,7 +10,7 @@
   * This will take all of our react files and compile it down into one compact javascript file
   * It creates a build directory.  Inside the build directory is an `index.html` file and inside `build/static/js` is the JavaScript production file.  We will be taking those two files and deploy to AWS
 
-#3 Start development environment
+## Start development environment
   * `npm start`
   * This will launch the default react app locally on `localhost:3000`
 
@@ -25,3 +25,6 @@
   * `docker build -f Dockerfile.dev` .
 
 ## Delete node_modules directory locally or use .dockerignore and put node_modules in it
+
+## Run the docker image
+   * `docker run -it -p 3000:3000 CONTAINER_ID`
