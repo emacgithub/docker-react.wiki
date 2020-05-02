@@ -19,4 +19,4 @@
 [[images/docker-react-3.png]]
 
 # Create Dev docker file
-  * Dockerfile.dev
+  * [Dockerfile.dev](https://github.com/emacgithub/docker-react/blob/master/frontend/Dockerfile.dev)
