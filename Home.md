@@ -23,3 +23,5 @@
 
 ## Build Docker dev image
   * `docker build -f Dockerfile.dev` .
+
+## Delete node_modules directory locally or use .dockerignore and put node_modules in it
