@@ -20,3 +20,6 @@
 
 # Create Dev docker file
   * [Dockerfile.dev](https://github.com/emacgithub/docker-react/blob/master/frontend/Dockerfile.dev)
+
+# Build Docker dev image
+  * `docker build -f Dockerfile.dev` .
