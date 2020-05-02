@@ -17,3 +17,6 @@
 # Create two docker containers.  One for development and one for production
 
 [[images/docker-react-3.png]]
+
+# Create Dev docker file
+  * Dockerfile.dev
