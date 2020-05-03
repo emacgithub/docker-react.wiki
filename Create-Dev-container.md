@@ -1,3 +1,7 @@
+## Dev Container
+The dev container has the react dev server inside of it so it can transpile our react code to pure vanilla js code to execute
+[[images/docker-react-dev-1.png]]
+
 ## Create Dev docker file
   * [Dockerfile.dev](https://github.com/emacgithub/docker-react/blob/master/frontend/Dockerfile.dev)
 
