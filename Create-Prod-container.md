@@ -1,3 +1,3 @@
 ## Prod container
 
-[[docker-react-prod-1.png]]
+[[images/docker-react-prod-1.png]]
