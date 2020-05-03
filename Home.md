@@ -46,3 +46,4 @@ will pick up
    * Instead of `docker run -it -p 3000:3000 -v /apps/node_modules -v ${PWD}:/app -e CHOKIDAR_USEPOLLING=true <IMAGE ID>`
    * Use [docker-compose.yml](https://github.com/emacgithub/docker-react/blob/master/frontend/docker-compose.yml) to encapsulate all that 
    * Run `docker-compose up`
+   * Run this if changes aren't picking up after docker-compose.yml changes `docker-compose down && docker-compose up --build`
