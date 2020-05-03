@@ -19,3 +19,4 @@
 [[images/docker-react-3.png]]
 
   * [Create a Dev docker container](https://github.com/emacgithub/docker-react/wiki/Create-Dev-container)
+  * [Run Tests in container](https://github.com/emacgithub/docker-react/wiki/Run-Tests-in-the-container)
