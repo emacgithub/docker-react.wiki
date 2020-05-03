@@ -41,3 +41,8 @@ will pick up
    * Goto `localhost:3000`
    * Open up `App.js` and change the text that displays on the screen and save file
    * Go to `localhost:3000` and see the change reflect
+
+## Use docker compose instead of the long docker run command
+   * Instead of `docker run -it -p 3000:3000 -v /apps/node_modules -v ${PWD}:/app -e CHOKIDAR_USEPOLLING=true <IMAGE ID>`
+   * Use docker-compose.yml to encapsulate all that 
+   * Run `docker-compose up`
