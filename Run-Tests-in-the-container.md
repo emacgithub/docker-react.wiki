@@ -21,3 +21,6 @@
 # Create a test container in docker-compose.yml
   * Pro is you don't have to run the docker exec command every time. Con you lose the ability to have interactive mode
   * Update the [docker-compose.yml](https://github.com/emacgithub/docker-react/blob/master/frontend/docker-compose.yml) to have another service called test.  It has everything that the web service has except a different CMD.  
+ * Rebuild and restart docker compose file
+   * `docker-compose up --build`
+ * The output will show two container starting up `web` and test` and the `test logs will show results of test cases
