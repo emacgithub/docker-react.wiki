@@ -10,4 +10,5 @@ We will create a multi-step docker build that has a build phase and a run phase.
 * The build phase will be discarded when done
 
 ## Create production Dockerfile
-   * Dockerfile
+   * [Dockerfile](https://github.com/emacgithub/docker-react/blob/master/frontend/Dockerfile)
+     * Read the comments in the file to understand how it works
