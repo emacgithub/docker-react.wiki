@@ -12,3 +12,9 @@ We will create a multi-step docker build that has a build phase and a run phase.
 ## Create production Dockerfile
    * [Dockerfile](https://github.com/emacgithub/docker-react/blob/master/frontend/Dockerfile)
      * Read the comments in the file to understand how it works
+## Build the production image
+   * `docker build .`
+## Start up the container on port 8080.  Nginx default port is 80
+   * `docker run -p 8080:80 <IMAGE_ID>`
+## Hit the url and see the react app
+   * `localhost:8080`
