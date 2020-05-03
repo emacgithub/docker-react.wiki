@@ -8,3 +8,6 @@ We will create a multi-step docker build that has a build phase and a run phase.
 * The build phase will build the production files using node as the base image and npm to install the files
 * The run phase will use nginx as the base image to serve up the javascript files.
 * The build phase will be discarded when done
+
+## Create production Dockerfile
+   * Dockerfile
